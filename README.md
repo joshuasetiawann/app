@@ -1,6 +1,17 @@
-# KisahKita
+<div align="center">
+
+# 💞 KisahKita
 
 **A shared space for two people, even when they are miles apart.**
+
+![React 19](https://img.shields.io/badge/React-19-149ECA?style=flat&logo=react&logoColor=white)
+![TypeScript 6](https://img.shields.io/badge/TypeScript-6-3178C6?style=flat&logo=typescript&logoColor=white)
+![Capacitor 8](https://img.shields.io/badge/Capacitor-8-119EFF?style=flat&logo=capacitor&logoColor=white)
+![Supabase Backend](https://img.shields.io/badge/Supabase-Backend-208B5C?style=flat&logo=supabase&logoColor=white)
+
+</div>
+
+---
 
 KisahKita helps long-distance couples keep everyday moments in one place: conversations, photos, food journals, memories, plans, and countdowns to the next visit. Each partner has an account and joins the same private couple space through an invitation code.
 
